@@ -22,6 +22,8 @@ Welcome to the Resume wiki!
 
 ### 6.Github
 
+![](https://arpitapandey.netlify.app/Skills.jpg)
+
 
 ## This is the first stage of my site so I am going to be editing the basics.
 ## Currently I am working with Formspree to make the contact form be functional.
